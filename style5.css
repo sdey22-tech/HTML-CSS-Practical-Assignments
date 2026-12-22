@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 30px;
+}
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+li {
+    margin: 10px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+}
